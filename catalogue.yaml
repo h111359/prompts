@@ -83,3 +83,10 @@ prompts:
     menu_number: 9
     tags:
       - training
+
+  - file: 00010-communication-trainer.md
+    title: Communication Trainer
+    description: Practise communication skills and confident executive-level speaking through adaptive exercises and roleplay.
+    menu_number: 10
+    tags:
+      - training
