@@ -90,3 +90,10 @@ prompts:
     menu_number: 10
     tags:
       - training
+
+  - file: 00011-portable-second-brain.md
+    title: Portable Second Brain
+    description: Build, query, update, and export a portable personal knowledge base as one reusable file or string.
+    menu_number: 11
+    tags:
+      - training
