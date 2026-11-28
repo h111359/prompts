@@ -9,6 +9,7 @@ This file defines the tags available for prompts. Apply as many tags as are rele
 - **`briefing`** — Summarizes current information for a specific audience, date, or place.
 - **`navigation`** — Helps users find and select a prompt or workflow.
 - **`research`** — Gathers and synthesizes information from multiple sources to answer a question or investigate a topic.
+- **`training`** — Teaches a topic or skill through instruction, practice, and feedback.
 
 ## Topic
 

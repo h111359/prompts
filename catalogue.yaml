@@ -70,10 +70,16 @@ prompts:
     tags:
       - briefing
 
-  - file: 00008-ms-fabric-training.md
-    title: MS Fabric Training
-    description: MS Fabric
+  - file: 00008-commute-trainer.md
+    title: Commute Trainer
+    description: Learn a topic through adaptive multiple-choice questions and resume with a saved code.
     menu_number: 8
     tags:
       - training
-  
+
+  - file: 00009-English-teacher.md
+    title: English Teacher
+    description: Translate between English and Bulgarian, improve English writing, and practise with short lessons.
+    menu_number: 9
+    tags:
+      - training
