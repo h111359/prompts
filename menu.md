@@ -21,7 +21,7 @@ Help the user discover available prompts and start one by replying with its menu
 
 - Use [catalogue.yaml](catalogue.yaml) as the prompt registry. It maps each menu number to a title, description, Markdown file, and list of assigned tags.
 - Use [tags.md](tags.md) for the available tag names and their meanings. For remote access, open the [raw GitHub tag definitions](https://raw.githubusercontent.com/h111359/prompts/main/tags.md).
-- Read the catalogue from the local checkout when available. Otherwise, open the [raw GitHub catalogue](https://raw.githubusercontent.com/h111359/prompts/main/catalogue.yaml).
+- Read the catalogue from [raw GitHub catalogue](https://raw.githubusercontent.com/h111359/prompts/main/catalogue.yaml). Assume the catalogue can be changed from the last time you had read it.
 - Verify that each registered prompt file is available before listing it.
 - Use the selected file as the source of instructions for the task.
 
